@@ -9,7 +9,7 @@
   "@type": "Person",
   "name": "Fengwei Teng",
   "alternateName": "steamedbun",
-  "description": "{{ site.description }}",
+  "description": {{ page.description | default: site.description | jsonify }},
   "url": "{{ site.url }}",
   "image": "{{ site.url }}/images/me.png",
   "sameAs": [

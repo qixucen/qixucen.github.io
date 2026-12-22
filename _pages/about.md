@@ -3,7 +3,7 @@ permalink: /
 title: "Fengwei Teng | Homepage - AI Researcher in NLP & Large Language Models"
 description: "Fengwei Teng's Personal Homepage. AI researcher specializing in Natural Language Processing and Large Language Models, with research focus on LLM test-time scaling, reasoning frameworks, and agentic workflows."
 author_profile: true
-last_modified_at: 2025-12-10
+last_modified_at: 2026-12-22
 redirect_from: 
   - /about/
   - /about.html
@@ -32,6 +32,14 @@ layout: default
 .badge-neurips {
     background-color: #8e44ad;
 }
+
+#scroll [data-github-stars] {
+    display: inline-flex;
+}
+
+#scroll [data-github-stars]:has(.github-stars-count:empty) {
+    display: none;
+}
 </style>
 
 {% if site.google_scholar_stats_use_cdn %}
@@ -42,16 +50,21 @@ layout: default
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-Hello👋, here is a person who stumbled into  the field of AI by accident and still hasn't left. He graduated from the Gaoling School of Artificial Intelligence at Renmin University of China with a bachelor's degree.
+Hello👋, here is a person who stumbled into the field of AI by accident and still hasn't left. He is a PhD student in Computer Science at UC Davis. He graduated from the Gaoling School of Artificial Intelligence at Renmin University of China with a bachelor's degree.
 
-His research interests lie primarily in Natural Language Processing (NLP), with a focus on LLM test-time scaling through approaches including frameworks and post-training.
-
-# 🔥 News
-
-- *2025.09.19*: &nbsp;🥳🥳 [AoT](https://arxiv.org/abs/2502.12018) is accepted by NeurIPS 2025!
-- *2025.02.11*: &nbsp;🥳🥳 [AFlow](https://arxiv.org/abs/2410.10762) is accepted by ICLR 2025 as an <span style="color: red;">Oral</span>!
+He's a human with a love of language and a way with words. Naturally, he's always been curious about how to make LLMs better. How we go about that has changed over the years, and so has he.
 
 # 📝 Selected Publications
+
+<div class='paper-box' id='scroll'><div class='paper-box-image'><div><a href="images/scroll.png"><img src="images/scroll.png" alt="Figure 2 from SCRoll showing upstream sampling, downstream sampling and prefix cache reuse" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[EMNLP 2026]** Skip-Connected Rollouts for Mid-Trajectory Rewards in GRPO \[[paper](https://aclanthology.org/2026.findings-emnlp.934/)\]\[[code](https://github.com/qixucen/SCRoll)\]<span data-github-stars="qixucen/SCRoll" style="align-items: stretch; vertical-align: middle; height: 20px; font-size: 11px; line-height: 1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 600;"><span style="display: inline-flex; align-items: center; padding: 0 6px; background: #f6f8fa; color: #24292f; border: 1px solid #d0d7de; border-right: none; border-radius: 6px 0 0 6px;"><img src="https://github.githubassets.com/favicons/favicon.svg" alt="" style="height:14px;width:14px;vertical-align:middle;margin-right:4px">Stars</span><span class="github-stars-count" style="display: inline-flex; align-items: center; padding: 0 6px; background: #f6f8fa; color: #24292f; border: 1px solid #d0d7de; border-radius: 0 6px 6px 0;"></span></span>
+
+**Fengwei Teng**, Jinyi Bai, Xinhao Yao, Demi Wang, Jiahao Zhao, Zhijiang Guo
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/aot.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -83,6 +96,7 @@ Jiayi Zhang, Jinyu Xiang, Zhaoyang Yu, **Fengwei Teng**, Xionghui Chen, Jiaqi Ch
 
 # 📖 Educations
 
+- *2026–present* PhD in Computer Science, University of California, Davis <span style="float: right;">Davis, CA, USA</span>
 - *2020.09 - 2024.06* B. Eng in Artificial, Renmin University of China, Gaoling School of Artificial Intelligence <span style="float: right;">Beijing, China</span>
   - Graduation thesis recommendation
 
