@@ -1,7 +1,7 @@
 // 添加平滑滚动效果
 document.addEventListener('DOMContentLoaded', function() {
   // 获取所有导航链接
-  const navLinks = document.querySelectorAll('.masthead__menu-item a');
+  const navLinks = document.querySelectorAll('.masthead__menu-item a:not(#theme-toggle)');
   
   // 添加点击事件监听器
   navLinks.forEach(link => {
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
         e.preventDefault();
         
         const targetId = this.getAttribute('href');
-        const targetElement = document.querySelector(targetId);
+        const targetElement = document.getElementById(targetId.slice(1));
         
         if (targetElement) {
           // 平滑滚动到目标元素
@@ -24,37 +24,29 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
   
-  // 主题切换功能
+  const root = document.documentElement;
   const themeToggle = document.getElementById('theme-toggle');
   const themeIcon = themeToggle.querySelector('i');
-  
-  // 检查用户之前是否设置了主题偏好
-  const currentTheme = localStorage.getItem('theme');
-  if (currentTheme === 'dark') {
-    document.body.classList.add('dark-theme');
-    themeIcon.classList.remove('fa-moon');
-    themeIcon.classList.add('fa-sun');
+
+  function updateThemeControl() {
+    const dark = root.classList.contains('dark-theme');
+    themeIcon.classList.toggle('fa-moon', !dark);
+    themeIcon.classList.toggle('fa-sun', dark);
+    themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   }
-  
-  // 点击按钮切换主题
-  themeToggle.addEventListener('click', function(e) {
-    e.preventDefault();
-    
-    // 在body上切换暗色主题类
-    document.body.classList.toggle('dark-theme');
-    
-    // 更新图标
-    if (document.body.classList.contains('dark-theme')) {
-      themeIcon.classList.remove('fa-moon');
-      themeIcon.classList.add('fa-sun');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      themeIcon.classList.remove('fa-sun');
-      themeIcon.classList.add('fa-moon');
-      localStorage.setItem('theme', 'light');
+
+  updateThemeControl();
+  themeToggle.addEventListener('click', function(event) {
+    event.preventDefault();
+    const dark = root.classList.toggle('dark-theme');
+    updateThemeControl();
+    try {
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    } catch (error) {
+      // Keep the current page usable even when preferences cannot be saved.
     }
   });
-  
+
   // 添加滚动动画
   const animateElements = document.querySelectorAll('h1, h2, h3, p, ul, .profile_box');
   
