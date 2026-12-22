@@ -48,7 +48,7 @@ He's a human with a love of language and a way with words. Naturally, he's alway
 
 # 📝 Selected Publications
 
-<div class='paper-box' id='scroll'><div class='paper-box-image'><div><a href="images/scroll.png"><img src="images/scroll.png" alt="Figure 2 from SCRoll showing upstream sampling, downstream sampling and prefix cache reuse" width="100%"></a></div></div>
+<div class='paper-box' id='scroll'><div class='paper-box-image'><div><a class="image-popup" href="images/scroll.png"><img src="images/scroll.png" alt="Figure 2 from SCRoll showing upstream sampling, downstream sampling and prefix cache reuse" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[EMNLP 2026]** Skip-Connected Rollouts for Mid-Trajectory Rewards in GRPO \[[paper](https://aclanthology.org/2026.findings-emnlp.934/)\]\[[code](https://github.com/qixucen/SCRoll)\]
@@ -58,7 +58,7 @@ He's a human with a love of language and a way with words. Naturally, he's alway
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/aot.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class="image-popup" href="images/aot.png"><img src="images/aot.png" alt="Atom of Thoughts decomposition and contraction steps" width="80%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <img src="images/neurips.png" alt="NeurIPS" style="height: 1.1em; vertical-align: middle; margin-right: 0.25em;"> **[NeurIPS 2025]** Atom of Thoughts for Markov LLM Test-Time Scaling \[[paper](https://arxiv.org/abs/2502.12018)\]\[[code](https://github.com/qixucen/atom)\]<span class="stat-badge" data-github-stars="qixucen/atom"><span><img src="https://github.githubassets.com/favicons/favicon.svg" alt="">Stars</span><span class="github-stars-count">···</span></span>\[[post](https://x.com/didiforx/status/1895902471635288252)\]<span class="stat-badge"><span>𝕏 Views</span><span>390K+</span></span>\[[report](https://mp.weixin.qq.com/s/UPMC6aQ1zHtpHO4FL1eVdA)\] (机器之心)
@@ -68,7 +68,7 @@ He's a human with a love of language and a way with words. Naturally, he's alway
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/aflow.png?v=2' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class="image-popup" href="images/aflow.png?v=2"><img src="images/aflow.png?v=2" alt="AFlow operators and workflow search" width="80%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <img src="images/iclr.png" alt="ICLR" style="height: 1.1em; vertical-align: middle; margin-right: 0.25em;"> **[ICLR 2025 Oral (1.8%)]** AFlow: Automating Agentic Workflow Generation \[[paper](https://arxiv.org/abs/2410.10762)\]\[[code](https://github.com/FoundationAgents/AFlow)\]<span class="stat-badge" data-github-stars="FoundationAgents/AFlow"><span><img src="https://github.githubassets.com/favicons/favicon.svg" alt="">Stars</span><span class="github-stars-count">···</span></span>\[[report](https://mp.weixin.qq.com/s/5YpPFYIpuCkSf0sJp0_RnQ)\] (机器之心)

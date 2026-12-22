@@ -37,6 +37,8 @@
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
+// Keep transparent paper figures readable when enlarged.
+$mfp-image-background: #fff;
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
@@ -55,6 +57,14 @@
         display: flex;
         width: 100%;
         order: 2;
+        a {
+            cursor: zoom-in;
+        }
+
+        a:focus-visible img {
+            box-shadow: 0 0 10px rgba(#000, 0.25);
+        }
+
         img {
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
@@ -275,6 +285,11 @@ h1:before, .anchor:before {
     // Transparent diagrams have dark labels designed for white paper.
     background: #fff;
     box-shadow: var(--box-shadow);
+  }
+
+  .paper-box-image a:hover img,
+  .paper-box-image a:focus-visible img {
+    box-shadow: 0 0 10px rgba(#8cb4ff, 0.4);
   }
 
   .stat-badge {
