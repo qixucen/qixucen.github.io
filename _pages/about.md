@@ -32,14 +32,6 @@ layout: default
 .badge-neurips {
     background-color: #8e44ad;
 }
-
-#scroll [data-github-stars] {
-    display: inline-flex;
-}
-
-#scroll [data-github-stars]:has(.github-stars-count:empty) {
-    display: none;
-}
 </style>
 
 {% if site.google_scholar_stats_use_cdn %}
@@ -59,7 +51,7 @@ He's a human with a love of language and a way with words. Naturally, he's alway
 <div class='paper-box' id='scroll'><div class='paper-box-image'><div><a href="images/scroll.png"><img src="images/scroll.png" alt="Figure 2 from SCRoll showing upstream sampling, downstream sampling and prefix cache reuse" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-**[EMNLP 2026]** Skip-Connected Rollouts for Mid-Trajectory Rewards in GRPO \[[paper](https://aclanthology.org/2026.findings-emnlp.934/)\]\[[code](https://github.com/qixucen/SCRoll)\]<span data-github-stars="qixucen/SCRoll" style="align-items: stretch; vertical-align: middle; height: 20px; font-size: 11px; line-height: 1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 600;"><span style="display: inline-flex; align-items: center; padding: 0 6px; background: #f6f8fa; color: #24292f; border: 1px solid #d0d7de; border-right: none; border-radius: 6px 0 0 6px;"><img src="https://github.githubassets.com/favicons/favicon.svg" alt="" style="height:14px;width:14px;vertical-align:middle;margin-right:4px">Stars</span><span class="github-stars-count" style="display: inline-flex; align-items: center; padding: 0 6px; background: #f6f8fa; color: #24292f; border: 1px solid #d0d7de; border-radius: 0 6px 6px 0;"></span></span>
+**[EMNLP 2026]** Skip-Connected Rollouts for Mid-Trajectory Rewards in GRPO \[[paper](https://aclanthology.org/2026.findings-emnlp.934/)\]\[[code](https://github.com/qixucen/SCRoll)\]
 
 **Fengwei Teng**, Jinyi Bai, Xinhao Yao, Demi Wang, Jiahao Zhao, Zhijiang Guo
 
