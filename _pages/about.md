@@ -3,7 +3,7 @@ permalink: /
 title: "Fengwei Teng | Homepage - AI Researcher in NLP & Large Language Models"
 description: "Fengwei Teng's Personal Homepage. AI researcher specializing in Natural Language Processing and Large Language Models, with research focus on LLM test-time scaling, reasoning frameworks, and agentic workflows."
 author_profile: true
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 redirect_from: 
   - /about/
   - /about.html
@@ -84,13 +84,6 @@ Jiayi Zhang, Jinyu Xiang, Zhaoyang Yu, **Fengwei Teng**, Xionghui Chen, Jiaqi Ch
 \[[code](https://github.com/didiforgithub/MetaGPT-MathAI)\]<span class="stat-badge" data-github-stars="didiforgithub/MetaGPT-MathAI"><span><img src="https://github.githubassets.com/favicons/favicon.svg" alt="">Stars</span><span class="github-stars-count">···</span></span>
 - *2023.12* Baidu & FounderPark AGI Hackathon - Second Place Award🥈 (¥10000)
 \[[code](https://github.com/didiforgithub/Prompt-Navigator)\]<span class="stat-badge" data-github-stars="didiforgithub/Prompt-Navigator"><span><img src="https://github.githubassets.com/favicons/favicon.svg" alt="">Stars</span><span class="github-stars-count">···</span></span>
-
-
-# 📖 Educations
-
-- *2026–present* PhD in Computer Science, University of California, Davis <span style="float: right;">Davis, CA, USA</span>
-- *2020.09 - 2024.06* B. Eng in Artificial, Renmin University of China, Gaoling School of Artificial Intelligence <span style="float: right;">Beijing, China</span>
-  - Graduation thesis recommendation
 
 # 💬 Invited Talks
 
